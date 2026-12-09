@@ -33,7 +33,10 @@ export async function db() {
         lang          TEXT NOT NULL,
         created_at    TIMESTAMPTZ NOT NULL DEFAULT now(),
         UNIQUE (email, server_name)
-      )`
+      );
+      ALTER TABLE waitlist ADD COLUMN IF NOT EXISTS guild_id TEXT;
+      ALTER TABLE waitlist ADD COLUMN IF NOT EXISTS member_count INTEGER;
+      ALTER TABLE waitlist ADD COLUMN IF NOT EXISTS member_count_at TIMESTAMPTZ;`
     )
     .then(() => undefined)
     .catch((err) => {

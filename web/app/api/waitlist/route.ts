@@ -2,11 +2,10 @@ import { NextResponse } from "next/server";
 import { db } from "@/lib/db";
 import { fr } from "@/dictionaries/fr";
 import { hasLocale } from "@/lib/i18n";
+import { inviteCode, lookupInvite, memberRange, type InviteInfo } from "@/lib/discord";
 
-const MEMBER_RANGES = fr.waitlist.membersOptions.map((o) => o.value);
 const THEMES = fr.waitlist.themeOptions.map((o) => o.value);
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-const INVITE_RE = /^(https?:\/\/)?(www\.)?(discord\.gg|discord\.com\/invite)\/[\w-]+\/?$/i;
 
 const str = (v: unknown, max: number) =>
   typeof v === "string" ? v.trim().slice(0, max) : "";
@@ -25,29 +24,44 @@ export async function POST(request: Request) {
   const email = str(body.email, 254).toLowerCase();
   const discordUser = str(body.discordUser, 64) || null;
   const serverName = str(body.serverName, 100);
-  const serverInvite = str(body.serverInvite, 200) || null;
-  const memberRange = str(body.memberRange, 20);
+  const serverInvite = str(body.serverInvite, 200);
+  const code = inviteCode(serverInvite);
   const theme = str(body.theme, 20);
   const lang = str(body.lang, 5);
 
   const valid =
     EMAIL_RE.test(email) &&
     serverName.length > 0 &&
-    (!serverInvite || INVITE_RE.test(serverInvite)) &&
-    MEMBER_RANGES.includes(memberRange) &&
+    code !== null &&
     THEMES.includes(theme) &&
     hasLocale(lang) &&
     body.consent === true;
 
   if (!valid) return NextResponse.json({ error: "invalid" }, { status: 400 });
 
+  // The invite gives the server's real member count. If Discord can't be reached,
+  // accept the sign-up anyway: the count is filled in later by the stats refresh.
+  let info: InviteInfo | null | undefined;
+  try {
+    info = await lookupInvite(code);
+  } catch (err) {
+    console.error("invite lookup failed at sign-up", err);
+  }
+  if (info === null) return NextResponse.json({ error: "invite" }, { status: 400 });
+
   try {
     const pool = await db();
     await pool.query(
-      `INSERT INTO waitlist (email, discord_user, server_name, server_invite, member_range, theme, lang)
-       VALUES ($1, $2, $3, $4, $5, $6, $7)
+      `INSERT INTO waitlist (email, discord_user, server_name, server_invite, member_range, theme, lang,
+                             guild_id, member_count, member_count_at)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)
        ON CONFLICT (email, server_name) DO NOTHING`,
-      [email, discordUser, serverName, serverInvite, memberRange, theme, lang]
+      [
+        email, discordUser, serverName, serverInvite,
+        info ? memberRange(info.memberCount) : "unknown",
+        theme, lang,
+        info?.guildId ?? null, info?.memberCount ?? null, info ? new Date() : null,
+      ]
     );
     return NextResponse.json({ ok: true });
   } catch (err) {

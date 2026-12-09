@@ -23,11 +23,15 @@ export async function GET(request: Request) {
 
   const pool = await db();
   const { rows } = await pool.query(
-    `SELECT created_at, email, discord_user, server_name, server_invite, member_range, theme, lang
+    `SELECT created_at, email, discord_user, server_name, server_invite, guild_id, member_count, member_count_at,
+            member_range, theme, lang
      FROM waitlist ORDER BY created_at`
   );
 
-  const header = ["created_at", "email", "discord_user", "server_name", "server_invite", "member_range", "theme", "lang"];
+  const header = [
+    "created_at", "email", "discord_user", "server_name", "server_invite", "guild_id", "member_count",
+    "member_count_at", "member_range", "theme", "lang",
+  ];
   const lines = [header.join(","), ...rows.map((r) => header.map((h) => csvCell(r[h])).join(","))];
 
   return new Response("﻿" + lines.join("\n"), {

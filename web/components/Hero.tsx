@@ -1,8 +1,9 @@
 import type { Dictionary } from "@/dictionaries/fr";
 import { Mascot, MascotHead } from "./Mascot";
-import { SignupCounter } from "./SignupCounter";
+import type { Locale } from "@/lib/i18n";
+import { NetworkStats } from "./NetworkStats";
 
-export function Hero({ dict }: { dict: Dictionary }) {
+export function Hero({ dict, lang }: { dict: Dictionary; lang: Locale }) {
   const h = dict.hero;
   return (
     <section className="relative overflow-hidden">
@@ -34,7 +35,7 @@ export function Hero({ dict }: { dict: Dictionary }) {
               {h.secondary}
             </a>
           </div>
-          <SignupCounter template={dict.waitlist.counter} className="mt-6" />
+          <NetworkStats dict={dict} lang={lang} variant="tiles" className="mt-8" />
         </div>
 
         {/* Illustration: the frog hops onto the discovery message the bot posts */}

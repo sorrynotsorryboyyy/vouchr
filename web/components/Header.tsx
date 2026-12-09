@@ -13,7 +13,6 @@ export function Header({ dict, lang }: { dict: Dictionary; lang: Locale }) {
         </Link>
         <nav className="hidden items-center gap-6 text-sm text-muted md:flex">
           <a href="#how" className="hover:text-fg">{dict.nav.how}</a>
-          <a href="#pricing" className="hover:text-fg">{dict.nav.pricing}</a>
           <a href="#faq" className="hover:text-fg">{dict.nav.faq}</a>
         </nav>
         <div className="flex items-center gap-3">

@@ -5,7 +5,7 @@ import type { Dictionary } from "@/dictionaries/fr";
 import type { Locale } from "@/lib/i18n";
 import { Mascot } from "./Mascot";
 
-type Status = "idle" | "submitting" | "success" | "invalid" | "error";
+type Status = "idle" | "submitting" | "success" | "invalid" | "invite" | "error";
 
 const field =
   "mt-1.5 w-full rounded-2xl border-2 border-border bg-bg px-4 py-3 text-base font-normal outline-none transition focus:border-frog";
@@ -27,14 +27,15 @@ export function WaitlistForm({ dict, lang }: { dict: Dictionary; lang: Locale })
           discordUser: data.get("discordUser"),
           serverName: data.get("serverName"),
           serverInvite: data.get("serverInvite"),
-          memberRange: data.get("memberRange"),
           theme: data.get("theme"),
           consent: data.get("consent") === "on",
           website: data.get("website"),
           lang,
         }),
       });
-      setStatus(res.ok ? "success" : res.status === 400 ? "invalid" : "error");
+      if (res.ok) return setStatus("success");
+      const body = await res.json().catch(() => null);
+      setStatus(res.status === 400 ? (body?.error === "invite" ? "invite" : "invalid") : "error");
     } catch {
       setStatus("error");
     }
@@ -68,19 +69,10 @@ export function WaitlistForm({ dict, lang }: { dict: Dictionary; lang: Locale })
       </label>
       <label className="text-sm font-bold">
         {t.invite}
-        {optional}
-        <input name="serverInvite" type="url" maxLength={200} placeholder={t.invitePlaceholder} className={field} />
+        <input name="serverInvite" type="url" required maxLength={200} placeholder={t.invitePlaceholder} className={field} />
+        <span className="mt-1 block text-xs font-normal text-muted">{t.inviteHint}</span>
       </label>
-      <label className="text-sm font-bold">
-        {t.members}
-        <select name="memberRange" required defaultValue="" className={field}>
-          <option value="" disabled>{t.choose}</option>
-          {t.membersOptions.map((o) => (
-            <option key={o.value} value={o.value}>{o.label}</option>
-          ))}
-        </select>
-      </label>
-      <label className="text-sm font-bold">
+      <label className="text-sm font-bold sm:col-span-2">
         {t.theme}
         <select name="theme" required defaultValue="" className={field}>
           <option value="" disabled>{t.choose}</option>
@@ -111,9 +103,9 @@ export function WaitlistForm({ dict, lang }: { dict: Dictionary; lang: Locale })
         >
           {status === "submitting" ? t.submitting : t.submit}
         </button>
-        {(status === "invalid" || status === "error") && (
+        {(status === "invalid" || status === "invite" || status === "error") && (
           <p role="alert" className="mt-3 text-center text-sm text-danger">
-            {status === "invalid" ? t.errors.invalid : t.errors.generic}
+            {t.errors[status === "error" ? "generic" : status]}
           </p>
         )}
       </div>

@@ -8,7 +8,6 @@ export const en: Dictionary = {
   },
   nav: {
     how: "How it works",
-    pricing: "Pricing",
     faq: "FAQ",
     cta: "Early access",
   },
@@ -64,48 +63,6 @@ export const en: Dictionary = {
       { title: "Measured results", text: "A unique invite link per campaign: see exactly how many members Vouchr brought you." },
     ],
   },
-  pricing: {
-    title: "Pricing",
-    subtitle: "Free forever. Options to go faster.",
-    soon: "At launch",
-    perWeek: "/week",
-    perMonth: "/month",
-    plans: [
-      {
-        name: "Free",
-        price: "€0",
-        period: "",
-        desc: "Visibility exchange",
-        features: ["Show 2 servers, get shown once", "Niche targeting", "Basic stats"],
-        highlight: false,
-      },
-      {
-        name: "Boost",
-        price: "€4.99",
-        period: "",
-        desc: "A quick kickstart",
-        features: ["~500 targeted displays", "No credits needed", "Track members gained"],
-        highlight: true,
-      },
-      {
-        name: "Spotlight",
-        price: "€9.99",
-        period: "/week",
-        desc: "Top spot",
-        features: ["Your server first in discoveries", "On every server in your niche", "Custom visual"],
-        highlight: false,
-      },
-      {
-        name: "Premium",
-        price: "€4.99",
-        period: "/month",
-        desc: "For ambitious servers",
-        features: ["Better ratio (3 for 2)", "Detailed stats", "Listing with image", "Multiple niches"],
-        highlight: false,
-      },
-    ],
-    note: "Indicative prices, subject to change before launch.",
-  },
   waitlist: {
     title: "Join early access",
     subtitle:
@@ -119,13 +76,7 @@ export const en: Dictionary = {
     serverNamePlaceholder: "My awesome server",
     invite: "Server invite link",
     invitePlaceholder: "https://discord.gg/…",
-    members: "Member count",
-    membersOptions: [
-      { value: "lt100", label: "Under 100" },
-      { value: "100-1k", label: "100 to 1,000" },
-      { value: "1k-10k", label: "1,000 to 10,000" },
-      { value: "gt10k", label: "Over 10,000" },
-    ],
+    inviteHint: "Pick a link that never expires. We use it to show your server and its member count.",
     theme: "Main niche",
     themeOptions: [
       { value: "gaming", label: "Gaming" },
@@ -142,7 +93,6 @@ export const en: Dictionary = {
       { value: "other", label: "Other" },
     ],
     choose: "Choose…",
-    counter: "{n} servers already signed up",
     consent: "I agree to be contacted by email about the Vouchr launch. I can unsubscribe at any time.",
     privacyLink: "Privacy policy",
     submit: "Sign me up",
@@ -151,14 +101,20 @@ export const en: Dictionary = {
     errors: {
       generic: "Something went wrong. Please try again in a moment.",
       invalid: "Please check the form fields.",
+      invite: "This invite link doesn't work: check that it hasn't expired.",
     },
+  },
+  stats: {
+    servers: { one: "server signed up", other: "servers signed up" },
+    members: { one: "member in total", other: "members in total" },
+    caption: "That many members who could discover your server.",
   },
   faq: {
     title: "FAQ",
     list: [
       {
         q: "Is Vouchr really free?",
-        a: "Yes. The visibility exchange is free forever: you show servers from your niche and get shown in return. Paid options just help you go faster.",
+        a: "Yes, 100% free. You show servers from your niche and your server gets shown in return. No subscription, no paid options.",
       },
       {
         q: "Does it follow Discord's rules?",
@@ -202,7 +158,7 @@ export const en: Dictionary = {
     ],
     privacyTitle: "Privacy policy",
     privacyBody: [
-      ["Data collected", "When you join the waitlist: your email and, if provided, your Discord username, your server's name, invite link, size and niche, plus the site language."],
+      ["Data collected", "When you join the waitlist: your email, your server's name, invite link and niche, your Discord username if provided, plus the site language. From the invite link, we fetch the server's public information from Discord (ID and member count) to display network statistics."],
       ["Purpose", "To notify you when Vouchr launches and to prepare the network (adjusting available niches). Your data is never sold or shared with third parties for marketing purposes."],
       ["Legal basis", "Your consent, given by ticking the form checkbox, which you can withdraw at any time."],
       ["Retention", "Until the service launches, then at most 12 months if you don't follow up, or until you ask for deletion."],

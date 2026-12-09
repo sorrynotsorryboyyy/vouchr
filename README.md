@@ -26,4 +26,8 @@ npm run dev                  # http://localhost:3000
 
 ## Récupérer les inscrits
 
-Ouvrir `https://<ton-site>/api/waitlist/export?token=<ADMIN_TOKEN>` : télécharge un CSV (email, pseudo Discord, serveur, taille, thème, langue), prêt pour un outil d'emailing au lancement du bot.
+Ouvrir `https://<ton-site>/api/waitlist/export?token=<ADMIN_TOKEN>` : télécharge un CSV (email, pseudo Discord, serveur, lien d'invitation, nombre de membres, thème, langue), prêt pour un outil d'emailing au lancement du bot.
+
+## Compteur du réseau
+
+`/api/stats` renvoie le nombre de serveurs inscrits et leur total de membres, affichés sur la page d'accueil. Le nombre de membres vient du lien d'invitation (API publique de Discord), il est relevé à l'inscription puis rafraîchi toutes les 12 h. Un serveur inscrit par deux admins ne compte qu'une fois. Le compteur reste caché tant qu'il y a moins de `NEXT_PUBLIC_STATS_MIN` serveurs (1 par défaut).

@@ -80,46 +80,6 @@ export function Features({ dict }: { dict: Dictionary }) {
   );
 }
 
-export function Pricing({ dict }: { dict: Dictionary }) {
-  const p = dict.pricing;
-  return (
-    <section id="pricing" className="scroll-mt-20 bg-surface-2/60 py-20">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <SectionTitle title={p.title} subtitle={p.subtitle} />
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {p.plans.map((plan) => (
-            <div
-              key={plan.name}
-              className={`card flex flex-col rounded-3xl border-2 bg-surface p-6 ${
-                plan.highlight ? "border-frog" : "border-border"
-              }`}
-            >
-              <h3 className="text-xl font-semibold">{plan.name}</h3>
-              <p className="text-sm text-muted">{plan.desc}</p>
-              <p className="mt-4 font-display text-4xl font-bold">
-                {plan.price}
-                <span className="font-sans text-sm font-normal text-muted">{plan.period}</span>
-              </p>
-              <ul className="mt-6 flex-1 space-y-2 text-sm">
-                {plan.features.map((f) => (
-                  <li key={f} className="flex gap-2">
-                    <span className="font-bold text-brand" aria-hidden="true">✓</span>
-                    {f}
-                  </li>
-                ))}
-              </ul>
-              <span className="mt-6 rounded-full bg-surface-2 py-2 text-center font-display text-sm font-semibold text-muted">
-                {p.soon}
-              </span>
-            </div>
-          ))}
-        </div>
-        <p className="mt-6 text-center text-xs text-muted">{p.note}</p>
-      </div>
-    </section>
-  );
-}
-
 export function Faq({ dict }: { dict: Dictionary }) {
   return (
     <section id="faq" className="scroll-mt-20 py-20">

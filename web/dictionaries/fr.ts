@@ -6,7 +6,6 @@ export const fr = {
   },
   nav: {
     how: "Fonctionnement",
-    pricing: "Tarifs",
     faq: "FAQ",
     cta: "Accès anticipé",
   },
@@ -62,48 +61,6 @@ export const fr = {
       { title: "Résultats mesurés", text: "Un lien d'invitation unique par campagne : tu vois exactement combien de membres Vouchr t'a apportés." },
     ],
   },
-  pricing: {
-    title: "Tarifs",
-    subtitle: "Gratuit pour toujours. Des options pour aller plus vite.",
-    soon: "Au lancement",
-    perWeek: "/semaine",
-    perMonth: "/mois",
-    plans: [
-      {
-        name: "Gratuit",
-        price: "0 €",
-        period: "",
-        desc: "Échange de visibilité",
-        features: ["Affiche 2 serveurs, sois affiché 1 fois", "Ciblage par thème", "Statistiques de base"],
-        highlight: false,
-      },
-      {
-        name: "Boost",
-        price: "4,99 €",
-        period: "",
-        desc: "Un coup d'accélérateur",
-        features: ["~500 affichages ciblés", "Sans avoir à gagner de crédits", "Suivi des membres gagnés"],
-        highlight: true,
-      },
-      {
-        name: "Mise en avant",
-        price: "9,99 €",
-        period: "/semaine",
-        desc: "La première place",
-        features: ["Ton serveur en tête des découvertes", "Sur tous les serveurs de ton thème", "Visuel personnalisé"],
-        highlight: false,
-      },
-      {
-        name: "Premium",
-        price: "4,99 €",
-        period: "/mois",
-        desc: "Pour les serveurs ambitieux",
-        features: ["Ratio amélioré (3 pour 2)", "Statistiques détaillées", "Annonce avec image", "Plusieurs thèmes"],
-        highlight: false,
-      },
-    ],
-    note: "Prix indicatifs, susceptibles d'évoluer d'ici le lancement.",
-  },
   waitlist: {
     title: "Rejoins l'accès anticipé",
     subtitle:
@@ -117,13 +74,7 @@ export const fr = {
     serverNamePlaceholder: "Mon super serveur",
     invite: "Lien d'invitation du serveur",
     invitePlaceholder: "https://discord.gg/…",
-    members: "Nombre de membres",
-    membersOptions: [
-      { value: "lt100", label: "Moins de 100" },
-      { value: "100-1k", label: "100 à 1 000" },
-      { value: "1k-10k", label: "1 000 à 10 000" },
-      { value: "gt10k", label: "Plus de 10 000" },
-    ],
+    inviteHint: "Choisis un lien qui n'expire jamais. On s'en sert pour afficher ton serveur et son nombre de membres.",
     theme: "Thème principal",
     themeOptions: [
       { value: "gaming", label: "Gaming" },
@@ -140,7 +91,6 @@ export const fr = {
       { value: "other", label: "Autre" },
     ],
     choose: "Choisir…",
-    counter: "{n} serveurs déjà inscrits",
     consent: "J'accepte d'être contacté par email au sujet du lancement de Vouchr. Je peux me désinscrire à tout moment.",
     privacyLink: "Politique de confidentialité",
     submit: "M'inscrire",
@@ -149,14 +99,20 @@ export const fr = {
     errors: {
       generic: "Une erreur est survenue. Réessaie dans un instant.",
       invalid: "Vérifie les champs du formulaire.",
+      invite: "Ce lien d'invitation ne fonctionne pas : vérifie qu'il n'a pas expiré.",
     },
+  },
+  stats: {
+    servers: { one: "serveur inscrit", other: "serveurs inscrits" },
+    members: { one: "membre au total", other: "membres au total" },
+    caption: "Autant de membres qui peuvent découvrir ton serveur.",
   },
   faq: {
     title: "Questions fréquentes",
     list: [
       {
         q: "Vouchr est-il vraiment gratuit ?",
-        a: "Oui. L'échange de visibilité est gratuit pour toujours : tu affiches des serveurs de ton thème et tu es affiché en retour. Les options payantes servent seulement à aller plus vite.",
+        a: "Oui, 100 % gratuit. Tu affiches des serveurs de ton thème et ton serveur est affiché en retour. Aucun abonnement, aucune option payante.",
       },
       {
         q: "Est-ce que ça respecte les règles de Discord ?",
@@ -200,7 +156,7 @@ export const fr = {
     ],
     privacyTitle: "Politique de confidentialité",
     privacyBody: [
-      ["Données collectées", "Lors de ton inscription à la liste d'attente : ton email, et si tu les fournis, ton pseudo Discord, le nom, le lien d'invitation, la taille et le thème de ton serveur, ainsi que la langue du site."],
+      ["Données collectées", "Lors de ton inscription à la liste d'attente : ton email, le nom, le lien d'invitation et le thème de ton serveur, ton pseudo Discord si tu le fournis, ainsi que la langue du site. À partir du lien d'invitation, nous récupérons auprès de Discord les informations publiques du serveur (identifiant et nombre de membres) pour afficher les statistiques du réseau."],
       ["Finalité", "Te prévenir du lancement de Vouchr et préparer l'ouverture du réseau (adapter les thèmes disponibles). Tes données ne sont jamais vendues ni partagées avec des tiers à des fins commerciales."],
       ["Base légale", "Ton consentement, que tu donnes en cochant la case du formulaire et que tu peux retirer à tout moment."],
       ["Durée de conservation", "Jusqu'au lancement du service, puis au maximum 12 mois si tu n'y donnes pas suite, ou jusqu'à ta demande de suppression."],
