@@ -6,7 +6,7 @@ const BELLY = "var(--frog-belly)";
 const INK = "var(--ink)";
 const CHEEK = "var(--cheek)";
 
-/** Hopr's original frog mascot, drawn inline so it follows the theme tokens. */
+/** Vouchr's original frog mascot, drawn inline so it follows the theme tokens. */
 export function Mascot({ pose = "sit", className = "" }: { pose?: Pose; className?: string }) {
   return (
     <svg viewBox="0 0 120 120" className={className} aria-hidden="true">

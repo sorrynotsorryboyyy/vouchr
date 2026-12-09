@@ -8,7 +8,7 @@ export function Header({ dict, lang }: { dict: Dictionary; lang: Locale }) {
   return (
     <header className="sticky top-0 z-20 border-b border-border/60 bg-bg/80 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
-        <Link href={`/${lang}`} aria-label="Hopr">
+        <Link href={`/${lang}`} aria-label="Vouchr">
           <Logo />
         </Link>
         <nav className="hidden items-center gap-6 text-sm text-muted md:flex">

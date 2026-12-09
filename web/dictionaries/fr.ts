@@ -1,8 +1,8 @@
 export const fr = {
   meta: {
-    title: "Hopr — Fais grandir ton serveur Discord, gratuitement",
+    title: "Vouchr — Fais grandir ton serveur Discord, gratuitement",
     description:
-      "Hopr fait découvrir ton serveur Discord aux communautés de ton thème. Affiche des serveurs, gagne des crédits, sois affiché ailleurs. Inscris-toi à l'accès anticipé.",
+      "Vouchr fait découvrir ton serveur Discord aux communautés de ton thème. Affiche des serveurs, gagne des crédits, sois affiché ailleurs. Inscris-toi à l'accès anticipé.",
   },
   nav: {
     how: "Fonctionnement",
@@ -15,12 +15,12 @@ export const fr = {
     title: "Fais grandir ton serveur Discord,",
     titleAccent: "gratuitement.",
     subtitle:
-      "Hopr fait découvrir ton serveur aux communautés qui parlent du même sujet que toi. Tu affiches des serveurs de ton thème, tu gagnes des crédits, et ton serveur est affiché partout ailleurs.",
+      "Vouchr fait découvrir ton serveur aux communautés qui parlent du même sujet que toi. Tu affiches des serveurs de ton thème, tu gagnes des crédits, et ton serveur est affiché partout ailleurs.",
     primary: "Rejoindre la liste d'attente",
     secondary: "Comment ça marche",
     preview: {
       header: "🔎 Serveurs Minecraft à découvrir",
-      footer: "Proposé par Hopr · annonces modérées",
+      footer: "Proposé par Vouchr · annonces modérées",
       servers: [
         { name: "Pixel Builders", desc: "Constructions créatives et concours chaque semaine", members: "2,4k membres" },
         { name: "Redstone Lab", desc: "Mécanismes, fermes et entraide technique", members: "860 membres" },
@@ -35,12 +35,12 @@ export const fr = {
     subtitle: "Trois étapes. Aucun argent à avancer.",
     steps: [
       {
-        title: "Ajoute Hopr",
+        title: "Ajoute Vouchr",
         text: "Invite le bot sur ton serveur, choisis ton thème et le salon où afficher les découvertes.",
       },
       {
         title: "Affiche des serveurs de ton thème",
-        text: "Hopr publie régulièrement une sélection de serveurs proches du tien. Tu choisis la fréquence : jamais de spam.",
+        text: "Vouchr publie régulièrement une sélection de serveurs proches du tien. Tu choisis la fréquence : jamais de spam.",
       },
       {
         title: "Gagne des crédits, sois découvert",
@@ -54,12 +54,12 @@ export const fr = {
     list: ["Gaming", "Minecraft", "Développement", "Sport", "Musique", "Art & design", "Anime & manga", "Études", "Crypto & finance", "Roleplay", "Tech", "Langues", "Créateurs de contenu", "Et bien d'autres…"],
   },
   features: {
-    title: "Pourquoi Hopr",
+    title: "Pourquoi Vouchr",
     list: [
       { title: "Ciblé par thème", text: "Ton serveur est présenté à des gens déjà intéressés par ton sujet. Des membres qui restent." },
       { title: "Zéro spam", text: "Un message groupé, à la fréquence choisie par l'admin. Ta communauté reste tranquille." },
       { title: "Annonces modérées", text: "Chaque serveur est vérifié avant d'entrer dans le réseau. Pas d'arnaques, pas de contenu douteux." },
-      { title: "Résultats mesurés", text: "Un lien d'invitation unique par campagne : tu vois exactement combien de membres Hopr t'a apportés." },
+      { title: "Résultats mesurés", text: "Un lien d'invitation unique par campagne : tu vois exactement combien de membres Vouchr t'a apportés." },
     ],
   },
   pricing: {
@@ -141,11 +141,11 @@ export const fr = {
     ],
     choose: "Choisir…",
     counter: "{n} serveurs déjà inscrits",
-    consent: "J'accepte d'être contacté par email au sujet du lancement de Hopr. Je peux me désinscrire à tout moment.",
+    consent: "J'accepte d'être contacté par email au sujet du lancement de Vouchr. Je peux me désinscrire à tout moment.",
     privacyLink: "Politique de confidentialité",
     submit: "M'inscrire",
     submitting: "Inscription…",
-    success: "C'est noté ! On te prévient dès que Hopr est disponible. 🎉",
+    success: "C'est noté ! On te prévient dès que Vouchr est disponible. 🎉",
     errors: {
       generic: "Une erreur est survenue. Réessaie dans un instant.",
       invalid: "Vérifie les champs du formulaire.",
@@ -155,20 +155,20 @@ export const fr = {
     title: "Questions fréquentes",
     list: [
       {
-        q: "Hopr est-il vraiment gratuit ?",
+        q: "Vouchr est-il vraiment gratuit ?",
         a: "Oui. L'échange de visibilité est gratuit pour toujours : tu affiches des serveurs de ton thème et tu es affiché en retour. Les options payantes servent seulement à aller plus vite.",
       },
       {
         q: "Est-ce que ça respecte les règles de Discord ?",
-        a: "Oui. Hopr n'envoie aucun message non sollicité : c'est l'admin qui installe le bot et choisit le salon et la fréquence. Hopr ne récompense jamais les membres qui rejoignent un serveur.",
+        a: "Oui. Vouchr n'envoie aucun message non sollicité : c'est l'admin qui installe le bot et choisit le salon et la fréquence. Vouchr ne récompense jamais les membres qui rejoignent un serveur.",
       },
       {
         q: "Mes membres vont-ils être spammés ?",
-        a: "Non. Hopr publie un seul message groupé, à la fréquence que tu choisis (par exemple une fois par jour ou par semaine), dans le salon de ton choix.",
+        a: "Non. Vouchr publie un seul message groupé, à la fréquence que tu choisis (par exemple une fois par jour ou par semaine), dans le salon de ton choix.",
       },
       {
         q: "Les crédits ont-ils une valeur en argent ?",
-        a: "Non. Les crédits servent uniquement à faire afficher ton serveur dans le réseau Hopr. Ils ne peuvent être ni retirés, ni échangés contre de l'argent.",
+        a: "Non. Les crédits servent uniquement à faire afficher ton serveur dans le réseau Vouchr. Ils ne peuvent être ni retirés, ni échangés contre de l'argent.",
       },
       {
         q: "Quand le bot sera-t-il disponible ?",
@@ -180,7 +180,7 @@ export const fr = {
     tagline: "Le réseau de découverte entre serveurs Discord.",
     legal: "Mentions légales",
     privacy: "Confidentialité",
-    disclaimer: "Hopr n'est pas affilié à Discord Inc. Discord est une marque de Discord Inc.",
+    disclaimer: "Vouchr n'est pas affilié à Discord Inc. Discord est une marque de Discord Inc.",
     language: "Langue",
   },
   notFound: {
@@ -196,12 +196,12 @@ export const fr = {
       ["Contact", "Email : {email}"],
       ["Directeur de la publication", "[Nom et prénom]"],
       ["Hébergement", "Site hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis. Données hébergées par Railway Corporation."],
-      ["Marques", "Hopr n'est pas affilié à Discord Inc. Discord est une marque déposée de Discord Inc."],
+      ["Marques", "Vouchr n'est pas affilié à Discord Inc. Discord est une marque déposée de Discord Inc."],
     ],
     privacyTitle: "Politique de confidentialité",
     privacyBody: [
       ["Données collectées", "Lors de ton inscription à la liste d'attente : ton email, et si tu les fournis, ton pseudo Discord, le nom, le lien d'invitation, la taille et le thème de ton serveur, ainsi que la langue du site."],
-      ["Finalité", "Te prévenir du lancement de Hopr et préparer l'ouverture du réseau (adapter les thèmes disponibles). Tes données ne sont jamais vendues ni partagées avec des tiers à des fins commerciales."],
+      ["Finalité", "Te prévenir du lancement de Vouchr et préparer l'ouverture du réseau (adapter les thèmes disponibles). Tes données ne sont jamais vendues ni partagées avec des tiers à des fins commerciales."],
       ["Base légale", "Ton consentement, que tu donnes en cochant la case du formulaire et que tu peux retirer à tout moment."],
       ["Durée de conservation", "Jusqu'au lancement du service, puis au maximum 12 mois si tu n'y donnes pas suite, ou jusqu'à ta demande de suppression."],
       ["Mesure d'audience", "Le site utilise Vercel Analytics pour compter les visites de façon anonyme, sans cookies et sans suivi d'une personne d'un site à l'autre."],

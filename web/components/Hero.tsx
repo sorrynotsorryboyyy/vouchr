@@ -51,7 +51,7 @@ export function Hero({ dict }: { dict: Dictionary }) {
               </div>
               <div>
                 <div className="font-display font-semibold">
-                  Hopr <span className="ml-1 rounded-md bg-brand-soft px-1.5 py-0.5 text-[10px] font-bold text-brand">BOT</span>
+                  VouchrBot <span className="ml-1 rounded-md bg-brand-soft px-1.5 py-0.5 text-[10px] font-bold text-brand">BOT</span>
                 </div>
                 <div className="text-xs text-muted">{h.preview.channel}</div>
               </div>

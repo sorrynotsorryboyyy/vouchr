@@ -16,7 +16,7 @@ export function LegalPage({
 }) {
   return (
     <main className="mx-auto max-w-2xl px-4 py-12 sm:px-6">
-      <Link href={`/${lang}`} aria-label="Hopr">
+      <Link href={`/${lang}`} aria-label="Vouchr">
         <Logo />
       </Link>
       <p className="mt-8">

@@ -1,4 +1,4 @@
-# Hopr
+# Vouchr
 
 Réseau de découverte entre serveurs Discord : le bot affiche des serveurs du même thème, chaque affichage rapporte des crédits, et les crédits servent à être affiché ailleurs.
 
@@ -20,7 +20,7 @@ npm run dev                  # http://localhost:3000
 2. **Vercel** : *Add New Project* → importer ce dépôt → **Root Directory : `web`**. Ajouter les variables d'environnement :
    - `DATABASE_URL` : l'URL Postgres de Railway
    - `ADMIN_TOKEN` : une longue chaîne aléatoire secrète
-   - `NEXT_PUBLIC_SITE_URL` : l'URL du site (ex. `https://hopr.gg`)
+   - `NEXT_PUBLIC_SITE_URL` : l'URL du site (ex. `https://vouchrbot.com`)
    - `NEXT_PUBLIC_CONTACT_EMAIL` : l'email de contact affiché dans les pages légales
 3. Déployer.
 

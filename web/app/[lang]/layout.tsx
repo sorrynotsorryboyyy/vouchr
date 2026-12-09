@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     openGraph: {
       title: dict.meta.title,
       description: dict.meta.description,
-      siteName: "Hopr",
+      siteName: "Vouchr",
       locale: lang,
       type: "website",
     },

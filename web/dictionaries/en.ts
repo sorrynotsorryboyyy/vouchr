@@ -2,9 +2,9 @@ import type { Dictionary } from "./fr";
 
 export const en: Dictionary = {
   meta: {
-    title: "Hopr — Grow your Discord server, for free",
+    title: "Vouchr — Grow your Discord server, for free",
     description:
-      "Hopr gets your Discord server discovered by communities in your niche. Show servers, earn credits, get shown everywhere else. Join early access.",
+      "Vouchr gets your Discord server discovered by communities in your niche. Show servers, earn credits, get shown everywhere else. Join early access.",
   },
   nav: {
     how: "How it works",
@@ -17,12 +17,12 @@ export const en: Dictionary = {
     title: "Grow your Discord server,",
     titleAccent: "for free.",
     subtitle:
-      "Hopr gets your server discovered by communities that talk about the same things you do. Show servers from your niche, earn credits, and get your server shown across the network.",
+      "Vouchr gets your server discovered by communities that talk about the same things you do. Show servers from your niche, earn credits, and get your server shown across the network.",
     primary: "Join the waitlist",
     secondary: "How it works",
     preview: {
       header: "🔎 Minecraft servers to discover",
-      footer: "Powered by Hopr · moderated listings",
+      footer: "Powered by Vouchr · moderated listings",
       servers: [
         { name: "Pixel Builders", desc: "Creative builds and weekly contests", members: "2.4k members" },
         { name: "Redstone Lab", desc: "Contraptions, farms and technical help", members: "860 members" },
@@ -37,12 +37,12 @@ export const en: Dictionary = {
     subtitle: "Three steps. No money upfront.",
     steps: [
       {
-        title: "Add Hopr",
+        title: "Add Vouchr",
         text: "Invite the bot to your server, pick your niche and the channel where discoveries are posted.",
       },
       {
         title: "Show servers from your niche",
-        text: "Hopr regularly posts a selection of servers similar to yours. You choose how often: never spammy.",
+        text: "Vouchr regularly posts a selection of servers similar to yours. You choose how often: never spammy.",
       },
       {
         title: "Earn credits, get discovered",
@@ -56,12 +56,12 @@ export const en: Dictionary = {
     list: ["Gaming", "Minecraft", "Development", "Sports", "Music", "Art & design", "Anime & manga", "Study", "Crypto & finance", "Roleplay", "Tech", "Languages", "Content creators", "And many more…"],
   },
   features: {
-    title: "Why Hopr",
+    title: "Why Vouchr",
     list: [
       { title: "Niche targeting", text: "Your server is shown to people already into your topic. Members who stick around." },
       { title: "Zero spam", text: "One grouped message, as often as the admin decides. Your community stays peaceful." },
       { title: "Moderated listings", text: "Every server is reviewed before joining the network. No scams, no shady content." },
-      { title: "Measured results", text: "A unique invite link per campaign: see exactly how many members Hopr brought you." },
+      { title: "Measured results", text: "A unique invite link per campaign: see exactly how many members Vouchr brought you." },
     ],
   },
   pricing: {
@@ -143,11 +143,11 @@ export const en: Dictionary = {
     ],
     choose: "Choose…",
     counter: "{n} servers already signed up",
-    consent: "I agree to be contacted by email about the Hopr launch. I can unsubscribe at any time.",
+    consent: "I agree to be contacted by email about the Vouchr launch. I can unsubscribe at any time.",
     privacyLink: "Privacy policy",
     submit: "Sign me up",
     submitting: "Signing up…",
-    success: "You're on the list! We'll let you know as soon as Hopr is live. 🎉",
+    success: "You're on the list! We'll let you know as soon as Vouchr is live. 🎉",
     errors: {
       generic: "Something went wrong. Please try again in a moment.",
       invalid: "Please check the form fields.",
@@ -157,20 +157,20 @@ export const en: Dictionary = {
     title: "FAQ",
     list: [
       {
-        q: "Is Hopr really free?",
+        q: "Is Vouchr really free?",
         a: "Yes. The visibility exchange is free forever: you show servers from your niche and get shown in return. Paid options just help you go faster.",
       },
       {
         q: "Does it follow Discord's rules?",
-        a: "Yes. Hopr never sends unsolicited messages: the admin installs the bot and picks the channel and frequency. Hopr never rewards members for joining a server.",
+        a: "Yes. Vouchr never sends unsolicited messages: the admin installs the bot and picks the channel and frequency. Vouchr never rewards members for joining a server.",
       },
       {
         q: "Will my members get spammed?",
-        a: "No. Hopr posts a single grouped message, as often as you choose (for example once a day or once a week), in the channel of your choice.",
+        a: "No. Vouchr posts a single grouped message, as often as you choose (for example once a day or once a week), in the channel of your choice.",
       },
       {
         q: "Do credits have any cash value?",
-        a: "No. Credits are only used to get your server shown in the Hopr network. They can't be withdrawn or exchanged for money.",
+        a: "No. Credits are only used to get your server shown in the Vouchr network. They can't be withdrawn or exchanged for money.",
       },
       {
         q: "When will the bot be available?",
@@ -182,7 +182,7 @@ export const en: Dictionary = {
     tagline: "The discovery network for Discord servers.",
     legal: "Legal notice",
     privacy: "Privacy",
-    disclaimer: "Hopr is not affiliated with Discord Inc. Discord is a trademark of Discord Inc.",
+    disclaimer: "Vouchr is not affiliated with Discord Inc. Discord is a trademark of Discord Inc.",
     language: "Language",
   },
   notFound: {
@@ -198,12 +198,12 @@ export const en: Dictionary = {
       ["Contact", "Email: {email}"],
       ["Publication director", "[Full name]"],
       ["Hosting", "Website hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA. Data hosted by Railway Corporation."],
-      ["Trademarks", "Hopr is not affiliated with Discord Inc. Discord is a registered trademark of Discord Inc."],
+      ["Trademarks", "Vouchr is not affiliated with Discord Inc. Discord is a registered trademark of Discord Inc."],
     ],
     privacyTitle: "Privacy policy",
     privacyBody: [
       ["Data collected", "When you join the waitlist: your email and, if provided, your Discord username, your server's name, invite link, size and niche, plus the site language."],
-      ["Purpose", "To notify you when Hopr launches and to prepare the network (adjusting available niches). Your data is never sold or shared with third parties for marketing purposes."],
+      ["Purpose", "To notify you when Vouchr launches and to prepare the network (adjusting available niches). Your data is never sold or shared with third parties for marketing purposes."],
       ["Legal basis", "Your consent, given by ticking the form checkbox, which you can withdraw at any time."],
       ["Retention", "Until the service launches, then at most 12 months if you don't follow up, or until you ask for deletion."],
       ["Audience measurement", "The site uses Vercel Analytics to count visits anonymously, without cookies and without tracking anyone across sites."],
